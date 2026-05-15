@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 Days. 3 Breakthroughs. | Exclusive Fitness Training</title>
+    <meta name="description" content="Unlock your fitness business potential with our exclusive 3-day breakthrough training. Limited slots available.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-smoke"></div>
+    
+    <header class="hero">
+        <div class="container">
+            <h1 class="main-title">
+                <span class="white">3 DAYS.</span>
+                <span class="gold">3 BREAKTHROUGHS.</span>
+            </h1>
+            <div class="divider"></div>
+        </div>
+    </header>
+
+    <main class="content">
+        <div class="container grid">
+            <!-- Day 1 -->
+            <section class="day-card" id="day-1">
+                <div class="day-label">DAY 1</div>
+                <div class="laptop-container">
+                    <img src="day1.png" alt="Day 1 Training" class="laptop-img">
+                </div>
+                <div class="day-description glass">
+                    <p><strong>Before clients, before content, before scaling</strong> — you need an offer that converts. You'll learn how to turn your fitness journey, knowledge, or skills into a simple offer people are ready to pay for — whether that's 1-on-1 training, group classes, or online coaching.</p>
+                </div>
+            </section>
+
+            <!-- Day 2 -->
+            <section class="day-card" id="day-2">
+                <div class="day-label">DAY 2</div>
+                <div class="laptop-container">
+                    <img src="day2.png" alt="Day 2 Training" class="laptop-img">
+                </div>
+                <div class="day-description glass">
+                    <p><span class="highlight">Getting one client is easy.</span> Building consistency is the goal. You'll learn how to structure your services, pricing, and systems so you can go from your first client to consistent 3K-5K+ months in fitness.</p>
+                </div>
+            </section>
+
+            <!-- Day 3 -->
+            <section class="day-card" id="day-3">
+                <div class="day-label">DAY 3</div>
+                <div class="laptop-container">
+                    <div class="laptop-placeholder">
+                        <div class="placeholder-content">
+                            <h3>STRUCTURE YOUR BUSINESS</h3>
+                            <div class="rocket-icon">🚀</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="day-description glass">
+                    <p><span class="highlight-gold">Most gym owners</span> don't have a marketing problem—they have a structure problem. In this training, you'll learn how to organize your offers, systems, and client journey to create predictable growth and stronger retention. Build a business that runs with clarity, not confusion.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <section class="cta-section">
+        <button class="cta-button" id="openForm">
+            <span class="btn-text">Unlock Free Access Now!</span>
+            <span class="btn-subtext">Limited Slots Left!</span>
+        </button>
+    </section>
+
+    <!-- Registration Modal -->
+    <div class="modal-overlay" id="registrationModal">
+        <div class="modal-content glass">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <div class="form-header">
+                <h2>Secure Your Spot</h2>
+                <p>Join the 3-Day Breakthrough Training for Free</p>
+            </div>
+            <form id="registrationForm">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="name@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                </div>
+                <button type="submit" class="submit-button">Start My Breakthrough →</button>
+            </form>
+            <div class="form-footer">
+                <p>🔒 Your information is secure and will never be shared.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
